@@ -1,8 +1,8 @@
 {
   "status": "success",
-  "timestamp_utc": "2026-12-18T16:46:02.337426+00:00",
-  "timestamp_label": "18 Dec 2026, 23:00 WIB",
-  "layer_file": "public/layers/suhu_20261218_1600.png",
+  "timestamp_utc": "2026-12-18T21:06:48.871806+00:00",
+  "timestamp_label": "19 Dec 2026, 04:00 WIB",
+  "layer_file": "public/layers/suhu_20261218_2100.png",
   "bounds": [
     [
       -11.0,
@@ -14,8 +14,8 @@
     ]
   ],
   "stats": {
-    "min_temp": 22.7,
-    "max_temp": 27.6,
-    "avg_temp": 26.1
+    "min_temp": 22.4,
+    "max_temp": 27.0,
+    "avg_temp": 25.5
   }
 }
